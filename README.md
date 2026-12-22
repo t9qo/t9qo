@@ -1,48 +1,28 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/t9qo/t9qo/7b7759076957476bbe75ef5ba5701ba5d76b7ac2/terminal.svg" width="100%" alt="t9qo Debian-inspired fastfetch terminal with terminal-rendered tiger avatar: Cyber Threat Intelligence, DFIR, Malware Analysis, Security Engineering, CTHIRI and eCDFP" />
+  <img src="./identity.svg" width="100%" alt="t9qo — Turki Almuraykhi. Debian-style terminal featuring a text-rendered tiger, cybersecurity research, CTHIRI and eCDFP, selected projects and toolchain." />
 </p>
-
-
-
-
-### `~/research`
-
-
-
-
-| Domain | Research interests |
-| :--- | :--- |
-| Threat Intelligence | Adversary analysis · Campaign tracking · IOC correlation |
-| Digital Forensics | Evidence acquisition · Incident investigation · Timeline reconstruction |
-| Malware Analysis | Static analysis · Behavioral research · Reverse engineering |
-| Security Engineering | Defensive tooling · Linux systems · Applied AI |
-
-
-
-
-### `~/toolchain`
-
-
-
-
-`Python` · `Linux` · `Ghidra` · `Wireshark` · `MITRE ATT&CK` · `STIX / TAXII`
-
-
-
-
----
-
-
-
 
 <p align="center">
-  <a href="https://turki20.sa">Research portfolio</a> &nbsp; • &nbsp; <a href="https://github.com/t9qo?tab=repositories">Repositories</a>
+  <a href="https://turki20.sa"><code>~/portfolio</code></a> &nbsp; · &nbsp;
+  <a href="https://github.com/t9qo?tab=repositories"><code>~/repositories</code></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/turki-almuraykhi-51130337a"><code>~/linkedin</code></a>
 </p>
 
+<details>
+<summary>Text profile</summary>
 
+**Turki Almuraykhi · t9qo**
 
+Cybersecurity Analyst focused on Cyber Threat Intelligence, Digital Forensics &amp; Incident Response, Malware Analysis, and Security Engineering.
 
-<p align="center"><sub>t9qo · Evidence-driven defensive security research.</sub></p>
+**Credentials:** CTHIRI · eCDFP.
 
+**Selected research:** SparroWocky (static analysis), ChocoShell (malware research), adversary analysis and digital evidence.
 
+**Engineering and lab interests:** DarkIntel, SATR-NX, Cipher.
 
+**Toolchain:** Linux, Python, Bash, Ghidra, Wireshark, MITRE ATT&amp;CK, STIX/TAXII.
+
+[Research portfolio](https://turki20.sa).
+
+</details>
