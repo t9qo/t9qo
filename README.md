@@ -3,7 +3,7 @@
 </p>
 <p align="center">
   <a href="https://t9qo.github.io/t9qo/">
-    <img src="https://raw.githubusercontent.com/t9qo/t9qo/804197d39d57cc5e79454df511f90deab4d483c8/identity.svg" width="100%" alt="t9qo — Turki Almuraykhi. Debian-style terminal with text-rendered tiger, research, credentials, projects and toolchain. Click to open interactive terminal." />
+    <img src="./identity.svg" width="100%" alt="t9qo — Turki Almuraykhi. Debian-style terminal with text-rendered tiger, research, credentials, projects and toolchain. Click to open interactive terminal." />
   </a>
 </p>
 <p align="center">
@@ -34,9 +34,9 @@ Cybersecurity Analyst focused on Cyber Threat Intelligence, Digital Forensics &a
 <details>
 <summary><code>$ ls ~/engineering</code></summary>
 
-- DarkIntel — cyber threat intelligence research platform
-- SATR-NX — security research and engineering
-- Cipher — isolated malware analysis lab
+- [hello-lens](https://github.com/t9qo/hello-lens) — explains TLS handshakes that break after post-quantum rollout
+- [unit-ratchet](https://github.com/t9qo/unit-ratchet) — fails a build when a systemd sandbox gets weaker
+- [workflow-pairs](https://github.com/t9qo/workflow-pairs) — labelled test pairs for GitHub Actions scanners
 
 </details>
 <details>

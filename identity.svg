@@ -94,9 +94,9 @@ text{font-family:TerminalMono,"DejaVu Sans Mono",monospace;font-size:17px;font-w
 <text x="26" y="385" class="red">CTI</text><text x="220" y="385">Adversary analysis, campaigns, IOC correlation</text>
 <text x="26" y="408" class="red">DFIR</text><text x="220" y="408">Evidence collection, triage, timeline analysis</text>
 <text x="26" y="453"><tspan class="green">t9qo@debian</tspan><tspan>:</tspan><tspan class="blue">~</tspan>$ ls ~/engineering</text>
-<text x="26" y="477" class="red">DarkIntel</text><text x="220" y="477">Cyber threat intelligence research platform</text>
-<text x="26" y="500" class="red">SATR-NX</text><text x="220" y="500">Security research and engineering</text>
-<text x="26" y="523" class="red">Cipher</text><text x="220" y="523">Isolated malware analysis lab</text>
+<text x="26" y="477" class="red">hello-lens</text><text x="220" y="477">TLS and post-quantum handshake analysis</text>
+<text x="26" y="500" class="red">unit-ratchet</text><text x="220" y="500">systemd sandbox regression checks</text>
+<text x="26" y="523" class="red">workflow-pairs</text><text x="220" y="523">GitHub Actions scanner test cases</text>
 <text x="26" y="568"><tspan class="green">t9qo@debian</tspan><tspan>:</tspan><tspan class="blue">~</tspan>$ cat ~/.toolchain</text>
 <text x="26" y="592" class="red">Systems</text><text x="220" y="592">Debian / Linux, Python, Bash</text>
 <text x="26" y="615" class="red">Analysis</text><text x="220" y="615">Ghidra, Wireshark, Digital Forensics</text>
